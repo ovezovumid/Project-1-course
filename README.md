@@ -16,9 +16,3 @@ Air Hockey
 - MediaPipe Hands
 - Canvas API
 - HTML5 Webcam API
-
-Запуск проекта
-
-1. Установите зависимости:
-```bash
-npm install
